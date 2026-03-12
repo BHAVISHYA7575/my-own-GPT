@@ -1,6 +1,7 @@
 # TOKENIZER 
 #x = "OM NAMAY SHIVAYH"
-x = "hello"
+with open('shakespeare.txt', 'r') as f:
+    x = f.read()
 vocab_dictionary = {}
 counter = 0 
 
